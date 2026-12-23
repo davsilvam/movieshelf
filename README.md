@@ -8,6 +8,9 @@
     Sua estante de filmes.
 </h4>
 
+> [!NOTE]
+> Projeto de estudo iniciado em 2023, arquivado e sem manutenção. O site continua no ar.
+
 <p align="center">
     <a href="#film_strip-sobre-o-projeto">Sobre o Projeto</a> •
     <a href="#art-visual-do-projeto">Visual do Projeto</a> •
@@ -101,6 +104,6 @@ Esse projeto está sob a [licença MIT](https://github.com/davsilvam/movieshelf/
 
 Feito com 💛 e ☕ por <a href="https://www.linkedin.com/in/davsilvam/">David Silva</a>.
 
-> [Portfólio](https://davidsilvam.vercel.app) &nbsp;&middot;&nbsp;
+> [Portfólio](https://davsilvam.com.br) &nbsp;&middot;&nbsp;
 > GitHub [@davsilvam](https://github.com/davsilvam) &nbsp;&middot;&nbsp;
 > Instagram [@davsilvam_](https://www.instagram.com/davsilvam_/)
